@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
 @import "tailwindcss";
 
 html {
@@ -9,6 +11,10 @@ html {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  /*font-family: "IBM Plex Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:*/
 }
 
 

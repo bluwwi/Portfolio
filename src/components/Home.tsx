@@ -71,14 +71,14 @@ const Home = ({ activity }: { activity: LanyardResponse | undefined }) => {
   };
 
   return (
-    <div className="min-h-[35vh] bg-[#131313] text-white pt-16">
+    <div className="min-h-[32vh] bg-[#131313] text-white pt-16">
       <JsonLd data={personData} />
       <div
         className="mx-auto flex "
         style={{
-          fontSize: "clamp(0.9rem, 1.1vw, 240rem)",
+          fontSize: "clamp(0.95rem, 1.1vw, 240rem)",
           padding:
-            "clamp(1.5rem, 2.5vw, 240rem) clamp(0.75rem, 0.75vw, 240rem) clamp(1rem, 1vw, 240rem)",
+            "clamp(1.5rem, 1vw, 240rem) clamp(0.75rem, 0.75vw, 240rem) clamp(1rem, 1vw, 240rem)",
         }}
       >
         <div
@@ -91,7 +91,7 @@ const Home = ({ activity }: { activity: LanyardResponse | undefined }) => {
           <div
             className="flex flex-col md:w-1/2 w-full"
             style={{
-              gap: "clamp(0.5rem, 0.5vw, 240rem)",
+              gap: "clamp(0.5rem, 0.8vw, 240rem)",
             }}
           >
             <h3
@@ -102,15 +102,15 @@ const Home = ({ activity }: { activity: LanyardResponse | undefined }) => {
             >
               About
             </h3>
-            <p className="mb-5 md:w-[75%] w-full leading-[1.35]">
+            <p className="mb-5 md:w-[85%] w-full leading-[1.40]">
               {
-                " Full-stack developer who builds scalable applications people actually use, from real-time backends to interactive, detail-oriented frontends. Currently building blu3, a real-time collaborative music platform with 200+ active users, and gluwi, a desktop AI coding agent  always looking for the next idea worth shipping. Ahmedabad. If you have an interesting idea, "
+                "I design software with the belief it's one of the most malleable mediums we have. At the moment, I'm interested in how tools connect with each other, how they act on our behalf, and how we interact with them across different modes. I currently lead Design at Cognition↗, an applied research lab building AI tooling for software creation. I studied Communication Design↗ and Human-Computer Interaction↗ at Carnegie Mellon University, an experience I hold fondly and will cherish for the rest of my life. If you have an interesting idea, "
               }{" "}
               <Link
                 href="mailto:heetvavadiya099@gmail.com"
                 className="hover:text-[#FDE037] hover:border-b hover:border-[#FDE037] border-dotted cursor-pointer"
               >
-                let's talk↗.
+                get in touch↗.
               </Link>
             </p>
 
@@ -126,7 +126,7 @@ const Home = ({ activity }: { activity: LanyardResponse | undefined }) => {
             <div
               className="w-[35%] flex flex-col"
               style={{
-                gap: "clamp(0.5rem, 0.5vw, 240rem)",
+                gap: "clamp(0.5rem, 0.8vw, 240rem)",
               }}
             >
               <h3
@@ -161,7 +161,7 @@ const Home = ({ activity }: { activity: LanyardResponse | undefined }) => {
             <div
               className="w-[65%] flex flex-col"
               style={{
-                gap: "clamp(0.5rem, 0.5vw, 240rem)",
+                gap: "clamp(0.5rem, 0.8vw, 240rem)",
               }}
             >
               <h3

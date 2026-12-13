@@ -92,9 +92,9 @@ const Projects = () => {
                       <h3
                         id="work-name"
                         style={{
-                          fontSize: "clamp(0.8rem, 0.7vw, 240rem)",
+                          fontSize: "clamp(1rem, 1vw, 240rem)",
                         }}
-                        className="text-base font-normal mono tracking-tight uppercase text-white"
+                        className="text-base mono capitalize text-white"
                       >
                         {project.title}
                       </h3>
@@ -102,9 +102,9 @@ const Projects = () => {
                         <p
                           id="work-date"
                           style={{
-                            fontSize: "clamp(0.8rem, 0.6vw, 240rem)",
+                 fontSize: "clamp(0.85rem, 0.75vw, 240rem)",
                           }}
-                          className="mono uppercase text-white/60 tracking-wide"
+                          className="mono capitalize text-white/80 "
                         >
                           {project.subtitle}
                         </p>
