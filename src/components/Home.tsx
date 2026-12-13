@@ -104,7 +104,7 @@ const Home = ({ activity }: { activity: LanyardResponse | undefined }) => {
             </h3>
             <p className="mb-5 md:w-[85%] w-full leading-[1.40]">
               {
-                "I design software with the belief it's one of the most malleable mediums we have. At the moment, I'm interested in how tools connect with each other, how they act on our behalf, and how we interact with them across different modes. I currently lead Design at Cognition↗, an applied research lab building AI tooling for software creation. I studied Communication Design↗ and Human-Computer Interaction↗ at Carnegie Mellon University, an experience I hold fondly and will cherish for the rest of my life. If you have an interesting idea, "
+                "I build software with a fascination for the systems beneath it and an appreciation for the beauty in how we experience it. At the moment, I'm interested in distributed systems, real-time infrastructure, and AI — exploring how complex engineering can coexist with thoughtful design and intuitive interactions. I care as much about how things feel as I do about how they work, finding beauty in both a well-designed interface and an elegant architecture. I study Computer Engineering at VGEC, Ahmedabad. If you have an interesting idea, "
               }{" "}
               <Link
                 href="mailto:heetvavadiya099@gmail.com"
